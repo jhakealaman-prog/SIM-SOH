@@ -1,0 +1,11 @@
+<div class="mt-12 p-10 bg-white rounded-2xl border border-outline-variant shadow-lg">
+<div class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-4xl" style="font-variation-settings: 'FILL' 1;">history_edu</span>
+</div>
+<h3 class="font-headline-lg text-headline-lg font-bold mb-4">Our Story</h3>
+<div class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed space-y-4">
+<p>SIM-SOH International Services (SIS) Inc. is a landbase agency which opened its flamboyant horizons in May, 1993. Nevertheless, it has been operating and continuously pro-active for the past twenty-four years serving and reaching out overseas job-seekers from the "End North Bound" to the "South End Bound" in the whole archipelago.</p>
+<p>With its rich imagination and perspective essence, our mission is cordially centered, designed and manifested to motivate, enlighten, partake and integrate constellation of unconditional assistance to young youth who are deserving, potential and highly qualified fully engross to work in so far a journey to be deployed overseas.</p>
+<p>We envision to be considered as one of the most prestigious agencies in the country evolving the "Magnet" of the worldwide market in the recruitment industry. Likewise, an epitomed, highly patronized, distinguished and respected agency for its transparency in favor of the OFW in accordance to the valid and binding benefits and standard salary rate will be imposed and admonished. Awareness to be safeguarded while away from the welfare of the family left behind.</p>
+</div>
+</div>

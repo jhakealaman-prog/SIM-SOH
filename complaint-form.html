@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Form - 1015 Brilliant Minds Inc.</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col">
+    <!-- Header Component -->
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md shadow-sm border-b border-gray-200">
+        <div class="flex justify-between items-center w-full px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto py-4">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-full overflow-hidden">
+                    <img src="logosim.webp" alt="SIM-SOH Logo" class="w-full h-full object-cover"/>
+                </div>
+                <span class="font-bold text-red-700 text-lg hidden md:block">SIM-SOH</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-8">
+                <a class="text-sm font-medium uppercase text-gray-600 hover:text-red-700 transition-colors" href="SIM-SOH.html#home">Home</a>
+                <a class="text-sm font-medium uppercase text-gray-600 hover:text-red-700 transition-colors" href="SIM-SOH.html#about">About</a>
+                <a class="text-sm font-medium uppercase text-gray-600 hover:text-red-700 transition-colors" href="SIM-SOH.html#services">Services</a>
+                <a class="text-sm font-medium uppercase text-gray-600 hover:text-red-700 transition-colors" href="SIM-SOH.html#branches">Branches</a>
+                <a class="text-sm font-medium uppercase text-gray-600 hover:text-red-700 transition-colors" href="SIM-SOH.html#offices">Offices</a>
+                <a class="text-sm font-medium uppercase text-gray-600 hover:text-red-700 transition-colors" href="SIM-SOH.html#contact">Contact</a>
+            </div>
+            <a href="complaint-form.html" class="bg-red-700 text-white px-6 py-2 rounded-lg text-sm font-medium uppercase hover:bg-red-800 transition-colors">
+                Request Assistance
+            </a>
+        </div>
+    </nav>
+    <!-- Main Content -->
+    <main class="flex-grow py-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto">
+            <div class="bg-white rounded-xl shadow-lg p-6 sm:p-8">
+                <h1 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-2">Complaint Form</h1>
+                <p class="text-gray-600 mb-6">Submit your complaint. All fields marked with * are required.</p>
+
+                <form class="space-y-5">
+                    <!-- Foreign Recruitment Agency -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Foreign Recruitment Agency *</label>
+                        <input type="text" placeholder="Agency name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition-all">
+                    </div>
+
+                    <!-- OFW's Full Name -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">OFW's Full Name *</label>
+                        <input type="text" placeholder="Full name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition-all">
+                    </div>
+
+                    <!-- Gender -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Gender *</label>
+                        <select class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition-all bg-white">
+                            <option value="">Select</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                        </select>
+                    </div>
+
+                    <!-- Birthdate -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Birthdate *</label>
+                        <div class="relative">
+                            <input type="text" placeholder="mm/dd/yyyy" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition-all">
+                            <span class="material-symbols-outlined absolute right-3 top-1/2 transform -translate-y-1/2 text-gray-400">calendar_today</span>
+                        </div>
+                    </div>
+
+                    <!-- Occupation -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Occupation *</label>
+                        <input type="text" placeholder="Occupation" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition-all">
+                    </div>
+
+                    <!-- Nation ID -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Nation ID *</label>
+                        <input type="text" placeholder="National ID" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition-all">
+                    </div>
+
+                    <!-- Passport No. -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Passport No. *</label>
+                        <input type="text" placeholder="Passport no." class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition-all">
+                    </div>
+
+                    <!-- E-mail -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">E-mail *</label>
+                        <input type="email" placeholder="you@example.com" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition-all">
+                    </div>
+
+                    <!-- Address -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Address</label>
+                        <textarea placeholder="Enter your address" rows="3" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition-all resize-none"></textarea>
+                        <button type="button" class="mt-2 flex items-center gap-2 text-red-600 hover:text-red-700 text-sm font-medium">
+                            <span class="material-symbols-outlined text-lg">location_on</span>
+                            Use my location
+                        </button>
+                    </div>
+
+                    <!-- Complaint -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Complaint *</label>
+                        <textarea id="complaint-text" placeholder="Describe your complaint..." rows="5" maxlength="10000" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-red-500 focus:border-red-500 outline-none transition-all resize-none"></textarea>
+                        <p class="text-sm text-gray-500 mt-1"><span id="char-count">0</span>/10,000 characters</p>
+                    </div>
+
+                    <!-- Image Evidences -->
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Image Evidences (optional, max 3 files: JPEG, PNG, GIF, WebP; 5MB each)</label>
+                        <div class="border-2 border-dashed border-gray-300 rounded-lg p-4">
+                            <input type="file" id="file-input" accept=".jpg,.jpeg,.png,.gif,.webp" multiple class="hidden">
+                            <button type="button" onclick="document.getElementById('file-input').click()" class="bg-gray-100 hover:bg-gray-200 text-gray-700 px-4 py-2 rounded-lg text-sm font-medium transition-colors">
+                                Choose Files
+                            </button>
+                            <span id="file-name" class="ml-3 text-gray-500 text-sm">No file chosen</span>
+                        </div>
+                    </div>
+
+                    <!-- Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-3 pt-4">
+                        <button type="submit" class="flex-1 bg-red-600 hover:bg-red-700 text-white py-3 rounded-lg font-medium transition-colors">
+                            Submit Complaint
+                        </button>
+                        <button type="button" class="flex-1 bg-white hover:bg-gray-50 text-gray-900 border border-gray-300 py-3 rounded-lg font-medium transition-colors">
+                            Cancel
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-100 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <p class="text-red-700 font-bold text-lg mb-4">SIM-SOH International</p>
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="#" class="text-sm text-gray-600 hover:text-red-700 transition-colors">PRIVACY POLICY</a>
+                <a href="#" class="text-sm text-gray-600 hover:text-red-700 transition-colors">TERMS OF SERVICE</a>
+                <a href="#" class="text-sm text-gray-600 hover:text-red-700 transition-colors">FAQ</a>
+            </div>
+            <p class="text-gray-500 text-sm">&copy; 2026 Yaramay CMS. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Character counter
+        const complaintText = document.getElementById('complaint-text');
+        const charCount = document.getElementById('char-count');
+        
+        complaintText.addEventListener('input', function() {
+            charCount.textContent = this.value.length;
+        });
+
+        // File input handler
+        const fileInput = document.getElementById('file-input');
+        const fileName = document.getElementById('file-name');
+        
+        fileInput.addEventListener('change', function() {
+            if (this.files.length > 0) {
+                if (this.files.length > 3) {
+                    alert('Maximum 3 files allowed');
+                    this.value = '';
+                    fileName.textContent = 'No file chosen';
+                } else {
+                    fileName.textContent = this.files.length + ' file(s) chosen';
+                }
+            } else {
+                fileName.textContent = 'No file chosen';
+            }
+        });
+
+        // Use my location button
+        document.querySelector('button[type="button"]').addEventListener('click', function() {
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(
+                    function(position) {
+                        alert('Location detected: ' + position.coords.latitude + ', ' + position.coords.longitude);
+                    },
+                    function(error) {
+                        alert('Unable to retrieve location. Please enable location services.');
+                    }
+                );
+            } else {
+                alert('Geolocation is not supported by your browser.');
+            }
+        });
+    </script>
+</body>
+</html>
